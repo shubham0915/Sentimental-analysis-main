@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Python env
+.venv/
+__pycache__/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Local model cache (too large for GitHub)
+outputs/hf_models/
+
+# Temporary Excel lock files
+outputs/~$*.xlsx
+~$*.xlsx
