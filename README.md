@@ -243,3 +243,25 @@ This ensures all dependent files exist before merge notebooks run.
 - All notebooks are configured for **local execution**.
 - Model files are cached in `outputs/hf_models/` to reduce repeated downloads.
 - If a notebook reports missing dependency or missing prior output file, run the upstream notebook first.
+
+---
+
+## 7) Streamlit Dashboard (Live Project UI)
+
+This project now includes a detailed dashboard file: `app.py`
+
+### Features
+- Multi-page project-oriented UI:
+  - **Overview** — KPI cards, file status, global sentiment distribution
+  - **Model Performance** — per-model charts, confidence histograms, cross-model positive rate comparison
+  - **Sarcasm Insights** — distribution, confidence, top triggers, review-level table
+  - **Consensus Comparison** — vote strength, model-vs-consensus breakdown
+  - **Data Explorer** — filter by hotel, traveller type, review text; download CSV
+  - **Pipeline** — file roles, output availability and run order
+- Reads generated Excel files directly from `outputs/`
+- Interactive filters and downloadable filtered CSV
+
+### Run locally
+1. Install dependencies: `pip install -r requirements.txt`
+2. Start dashboard: `streamlit run app.py`
+3. Open `http://localhost:8501` in your browser
